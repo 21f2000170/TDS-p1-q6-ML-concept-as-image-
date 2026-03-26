@@ -1,0 +1,6 @@
+{
+  "concept": "overfitting",
+  "model": "DALL-E 3",
+  "prompt": "A master tailor's studio, a single ornate mannequin wearing an impossibly over-detailed suit with hundreds of unnecessary seams...",
+  "metaphor": "A perfectly tailored suit fits one mannequin exactly but looks wrong on all others — like a model memorizing training data."
+}
